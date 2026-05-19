@@ -1,0 +1,32 @@
+.lol{
+background-color: #2A5D5A;
+} 
+.m{
+    background-color: #311313;
+    text-align: center;
+    color: white;
+    width:  636px;
+   
+    padding-top: 24px;
+    padding-bottom: 15px;
+    padding-left: 28px;
+    padding-right: 30px;
+    margin-left: 479px;
+    margin-right: 453px
+}
+.box{
+    background-color: black;
+    width: 1000px;
+    height: 638px;
+     margin-left: 409px;
+    margin-right: 453px
+}
+.top{
+    background-color: #1FE8B7;
+    width: 500px;
+    height: 300px;
+  padding-bottom: 54px;
+    padding-top: 54px;
+    padding-left: 40px;
+    padding-right: 39px;
+}
